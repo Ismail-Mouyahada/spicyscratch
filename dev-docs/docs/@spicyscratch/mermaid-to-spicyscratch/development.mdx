@@ -1,0 +1,60 @@
+# Development
+
+This page relates to developing the `@spicyscratch/mermaid-to-spicyscratch` package itself.
+
+## Setting up in Local
+
+To set up the library in local, follow the below steps 👇🏼
+
+### Clone the Repository
+
+Go to [@spicyscratch/mermaid-to-spicyscratch](https://github.com/spicyscratch/mermaid-to-spicyscratch) and clone the repository to your local.
+
+
+```bash
+git clone git@github.com:spicyscratch/mermaid-to-spicyscratch.git
+```
+
+### Install the dependencies
+
+Using `npm`
+
+```bash
+npm install @spicyscratch/mermaid-to-spicyscratch
+```
+
+Using `yarn`
+
+```bash
+yarn add @spicyscratch/mermaid-to-spicyscratch
+```
+
+### Run the playground server
+
+```bash
+yarn start
+```
+
+This will start the playground server in port `1234` and you start playing with the playground.
+
+## Creating a test release
+
+We will soon simplify creating release via commenting on GitHub PR similar till then you can create a release by following the below steps
+
+1. Create the build
+
+```bash
+yarn build
+```
+
+This will create the dist folder which we need to publish next.
+
+2. Publish the library
+
+Update the package name and version in [package.json](https://github.com/spicyscratch/mermaid-to-spicyscratch/blob/master/package.json) and run the below command to publish it
+
+```bash
+yarn publish
+```
+
+And thats all your test release is successfully created 🎉

@@ -1,0 +1,75 @@
+# JSON Schema
+
+The SpicyScratch data format uses plaintext JSON.
+
+## SpicyScratch files
+
+When saving an SpicyScratch scene locally to a file, the JSON file (`.spicyscratch`) is using the below format.
+
+### Attributes
+
+| Attribute | Description | Value |
+| --- | --- | --- |
+| `type` | The type of the SpicyScratch schema | `"spicyscratch"` |
+| `version` | The version of the SpicyScratch schema | number |
+| `source` | The source URL of the SpicyScratch application | `"https://spicyscratch.com"` |
+| `elements` | An array of objects representing spicyscratch elements on canvas | Array containing spicyscratch element objects |
+| `appState` | Additional application state/configuration | Object containing application state properties |
+| `files` | Data for spicyscratch `image` elements | Object containing image data |
+
+### JSON Schema example
+
+```json
+{
+  // schema information
+  "type": "spicyscratch",
+  "version": 2,
+  "source": "https://spicyscratch.com",
+
+  // elements on canvas
+  "elements": [
+    // example element
+    {
+      "id": "pologsyG-tAraPgiN9xP9b",
+      "type": "rectangle",
+      "x": 928,
+      "y": 319,
+      "width": 134,
+      "height": 90
+      /* ...other element properties */
+    }
+    /* other elements */
+  ],
+
+  // editor state (canvas config, preferences, ...)
+  "appState": {
+    "gridSize": 20,
+    "viewBackgroundColor": "#ffffff"
+  },
+
+  // files data for "image" elements, using format `{ [fileId]: fileData }`
+  "files": {
+    // example of an image data object
+    "3cebd7720911620a3938ce77243696149da03861": {
+      "mimeType": "image/png",
+      "id": "3cebd7720911620a3938c.77243626149da03861",
+      "dataURL": "data:image/png;base64,iVBORWOKGgoAAAANSUhEUgA=",
+      "created": 1690295874454,
+      "lastRetrieved": 1690295874454
+    }
+    /* ...other image data objects */
+  }
+}
+```
+
+## SpicyScratch clipboard format
+
+When copying selected spicyscratch elements to clipboard, the JSON schema is similar to `.spicyscratch` format, except it differs in attributes.
+
+### Attributes
+
+| Attribute | Description | Example Value |
+| --- | --- | --- |
+| `type` | The type of the SpicyScratch document. | "spicyscratch/clipboard" |
+| `elements` | An array of objects representing spicyscratch elements on canvas. | Array containing spicyscratch element objects (see example below) |
+| `files` | Data for spicyscratch `image` elements. | Object containing image data |

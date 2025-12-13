@@ -1,0 +1,42 @@
+# Installation
+
+`@spicyscratch/mermaid-to-spicyscratch` is published to npm. This library is used in [spicyscratch](https://spicyscratch.com) to transform mermaid syntax to SpicyScratch diagrams.
+
+Using `npm`
+
+```bash
+npm install @spicyscratch/mermaid-to-spicyscratch
+```
+
+Using `yarn`
+
+```bash
+yarn add @spicyscratch/mermaid-to-spicyscratch
+```
+
+## Usage
+
+Once the library is installed, its ready to use.
+
+```js
+import { parseMermaidToSpicyScratch } from "@spicyscratch/mermaid-to-spicyscratch";
+import { convertToSpicyScratchElements}  from "@spicyscratch/spicyscratch"
+
+try {
+  const { elements, files } = await parseMermaid(diagramDefinition, {
+    fontSize: DEFAULT_FONT_SIZE,
+  });
+  // currently the elements returned from the parser are in a "skeleton" format
+  // which we need to convert to fully qualified spicyscratch elements first
+  const spicyscratchElements = convertToSpicyScratchElements(elements);
+
+  // Render elements and files on SpicyScratch
+} catch (e) {
+  // Error handling
+}
+```
+
+## Playground
+
+ Try it out [here](https://mermaid-to-spicyscratch.vercel.app)
+

@@ -1,0 +1,7 @@
+@import "../css/theme";
+
+.spicyscratch {
+  .spicyscratch-button {
+    @include outlineButtonStyles;
+  }
+}

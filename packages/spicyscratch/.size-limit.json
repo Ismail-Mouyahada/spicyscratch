@@ -1,0 +1,16 @@
+[
+  {
+    "path": "dist/spicyscratch.production.min.js",
+    "limit": "340 kB"
+  },
+  {
+    "path": "dist/spicyscratch-assets/locales",
+    "name": "dist/spicyscratch-assets/locales",
+    "limit": "290 kB"
+  },
+  {
+    "path": "dist/spicyscratch-assets/vendor-*.js",
+    "name": "dist/spicyscratch-assets/vendor*.js",
+    "limit": "900 kB"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "strict": true,
+    "skipLibCheck": true,
+    "declaration": true,
+    "allowSyntheticDefaultImports": true,
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "resolveJsonModule": true,
+    "jsx": "react-jsx",
+    "emitDeclarationOnly": true,
+    "paths": {
+      "@spicyscratch/common": ["./common/src/index.ts"],
+      "@spicyscratch/common/*": ["./common/src/*"],
+      "@spicyscratch/element": ["./element/src/index.ts"],
+      "@spicyscratch/element/*": ["./element/src/*"],
+      "@spicyscratch/spicyscratch": ["./spicyscratch/index.tsx"],
+      "@spicyscratch/spicyscratch/*": ["./spicyscratch/*"],
+      "@spicyscratch/math": ["./math/src/index.ts"],
+      "@spicyscratch/math/*": ["./math/src/*"],
+      "@spicyscratch/utils": ["./utils/src/index.ts"],
+      "@spicyscratch/utils/*": ["./utils/src/*"]
+    }
+  }
+}
